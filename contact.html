@@ -1,0 +1,81 @@
+<!-- ========================================
+     FILE: contact.html
+     ======================================== -->
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Əlaqə - Fatimə Mirheydərova</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">FM</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Ana səhifə</a></li>
+                <li><a href="about.html" class="nav-link">Haqqımda</a></li>
+                <li><a href="skills.html" class="nav-link">Bacarıqlar</a></li>
+                <li><a href="hobbies.html" class="nav-link">Hobbilərim</a></li>
+                <li><a href="contact.html" class="nav-link active">Əlaqə</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="content-wrapper">
+            <h1 class="page-title">Əlaqə</h1>
+            
+            <div class="contact-section">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h3>Telefon</h3>
+                            <!-- UPDATE: Change phone number here if needed -->
+                            <p>+994 50 337 38 12</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📷</div>
+                        <div class="contact-details">
+                            <h3>Instagram</h3>
+                            <!-- UPDATE: Change Instagram username here if needed -->
+                            <p>@ff.mir_ova</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Mesaj göndərin</h2>
+                    <div class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="nameInput" class="form-input" placeholder="Ad və soyad" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="emailInput" class="form-input" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="messageInput" class="form-input form-textarea" rows="5" placeholder="Mesaj" required></textarea>
+                        </div>
+                        <button type="button" class="form-button" onclick="submitContactForm()">Göndər</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
